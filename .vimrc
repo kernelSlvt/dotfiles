@@ -26,7 +26,6 @@ Plugin 'mattn/emmet-vim'
 Plugin 'preservim/nerdtree' 
 Plugin 'vim-airline/vim-airline'
 Plugin 'morhetz/gruvbox'
-Plugin 'whatyouhide/vim-gotham'
 Plugin 'ryanoasis/vim-devicons'
 Plugin 'tpope/vim-commentary'
 
@@ -46,11 +45,10 @@ endif
 let g:user_emmet_install_global = 0
 autocmd FileType html,css EmmetInstall
 
-" colorscheme habamax
-" colorscheme gotham
 colorscheme gruvbox
 
 
+" ocaml dev env
 " ######################################################
 
 " ## added by OPAM user-setup for vim / base ## d611dd144a5764d46fdea4c0c2e0ba07 ## you can edit, but keep this line
